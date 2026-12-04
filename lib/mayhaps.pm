@@ -26,7 +26,7 @@ is equivalent to
 
 This module allows you to call methods conditionally.
 
-Methods are prefixed with C<mehaps::>, and the first argument is a conditional.
+Methods are prefixed with C<mayhaps::>, and the first argument is a conditional.
 When it is true, the method is called with the remaining arguments.
 Otherwise it returns the object.
 
